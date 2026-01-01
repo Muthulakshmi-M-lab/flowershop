@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            position: relative;
+             width: 100vw;
+            height: 100vh;
+        }
+        .sub1{
+            width: 100vw;
+            height: 75vh;
+            background-color: rgb(18, 99, 99);
+            position: absolute;
+            
+        }
+        .sub2{
+            width: 100vw;
+            height: 25vh;
+            background-color: rgb(38, 177, 33);
+            position: absolute;
+            top: 75vh;
+            left: 0vw;
+            overflow: hidden;
+            transition: all 1.0s ease-in-out;
+        }
+        .sub1 img{
+            width: 100vw;
+            height: 75vh;
+        }
+        .sub2 img{
+            width: 100vw;
+            height: 75vh;
+        }
+        .main:hover .sub2{
+            height: 75vh;
+            top: 25vh;
+
+        }
+        .sub3{
+            height: 10vh;
+            width: 30vw;
+            
+            color: #e6e0e0;
+            font-size: x-large;
+            position: absolute;
+            top: 15vh;
+            left: 75vw;
+        }
+        .sub3 td{
+            padding-left: 20px;
+        }
+        .sub4{
+            width: 100vw;
+            height: 10vh;
+            position:absolute;
+            
+            color: rgb(209, 82, 114);
+            top: 50vh;
+            left: -15vw;
+            font-style: italic;
+            text-align: center;
+            font-size: 100px;
+            transition: all 2s ease-in-out;
+        }
+        .main:hover .sub4{
+            top: 60vh;
+            left: 0vw;
+            color: aliceblue;
+        }
+        .sub5{
+            width: 10vw;
+            height: 10vh;
+            position: absolute;
+            top: 5vh;
+            left: 5vw;
+            
+        }
+        .sub5 img{
+            width: 10vw;
+            height: 10vh;
+        }
+        .main2{
+            width: 100vw;
+            height: 100vh;
+            
+            background-color: aqua;
+        }
+        .main2 video{
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;
+        }
+        .main3{
+            width: 100vw;
+            height: 100vh;
+            position: relative;
+            background-color: aqua;
+        }
+        .box{
+            width: 50vw;
+            height: 50vh;
+            position: absolute;
+            overflow: hidden;
+        }
+        .box img{
+            object-fit: cover;
+            width: 50vw;
+            height: 50vh;
+            transition: all 1s ease-in-out;
+        }
+        .box img:hover{
+            transform:scale3d(1.2,1.2,1.2) ;
+        }
+        .sub31{
+            background-color: blueviolet;
+            top: 0vh;
+            left: 0vw;
+            
+        }
+        .sub32{
+            background-color: rgb(7, 165, 104);
+             top: 0vh;
+            right: 0vw;
+        }
+        .sub33{
+            background-color: rgb(204, 26, 130);
+            top: 50vh;
+            left: 0vw;
+
+        }
+        .sub34{
+            background-color: rgb(36, 155, 235);
+            right: 0vw;
+            top: 50vh;
+        }
+        .main4{
+            width: 100vw;
+            height: 50vh;
+            
+            font-size: x-large;
+            text-align: center;
+        }
+        .main4 button{
+            width: 10vw;
+            height: 5vh;
+            color: rgb(0, 57, 107);
+            background-color: aqua;
+            border-radius: 20%;
+        }
+        .main4 button:hover{
+            background-color: rgb(7, 148, 66);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="sub1">
+             <img src="https://images.pexels.com/photos/35646/pexels-photo.jpg?cs=srgb&dl=garden-flower-close-up-35646.jpg&fm=jpg" alt="">
+        </div>
+        <div class="sub2">
+               <img src="https://images.pexels.com/photos/87840/daisy-pollen-flower-nature-87840.jpeg?cs=srgb&dl=plant-flower-macro-87840.jpg&fm=jpg" alt="">
+
+        </div>
+        <div class="sub3">
+            <table>
+                <tr>
+                    <td>Home</td>
+                    <td>Service</td>
+                    <td>Sales</td>
+                    
+                </tr>
+            </table>
+        </div>
+        <div class="sub4">
+            F    O    R      S    A    L    E    S
+
+        </div>
+        <div class="sub5">
+            <img src="https://png.pngtree.com/png-clipart/20240925/original/pngtree-flower-logo-as-a-brand-icon-vector-png-image_16085820.png">
+        </div>
+
+    </div>
+    <div class="main2">
+        <video src="vv2.mp4" autoplay loop mute></video>
+    </div>
+    <div class="main3">
+        <div class="box sub31">
+            <img src="https://images.pexels.com/photos/56866/garden-rose-red-pink-56866.jpeg?cs=srgb&dl=pexels-pixabay-56866.jpg&fm=jpg">
+        </div>
+        <div class="box sub32">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.A970O7JP_tl_NTR16tt0hgHaE7?w=626&h=417&rs=1&pid=ImgDetMain&o=7&rm=3">
+        </div>
+         <div class="box sub33">
+             <img src="https://images.pexels.com/photos/9611/flowers.jpg?cs=srgb&dl=flowers-nature-pink-9611.jpg&fm=jpg">
+        </div>
+        <div class="box sub34">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.thMHQZ39nsj2AOn4abfyPgHaE7?pid=ImgDet&w=191&h=126&c=7&o=7&rm=3">
+        </div>
+    </div>
+    <div class="main4">
+        <br><br>
+        <button>Explore</button>
+        <br><br>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ex, necessitatibus id saepe, recusandae reprehenderit voluptatibus hic, nam blanditiis provident error cupiditate accusantium iste velit harum adipisci voluptates aliquam qui explicabo.</p>
+        <br>
+        <h2 style="font-size: medium;">mlflower.com</h2>
+    </div>
+</body>
+</html>
